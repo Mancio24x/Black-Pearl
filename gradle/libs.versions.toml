@@ -1,7 +1,7 @@
 [versions]
 tesseract4android = "4.8.0"
 zxingAndroidEmbedded = "4.3.0"
-acra = "5.12.0"
+acra = "5.14.2"
 activityCompose = "1.10.1"
 activityKtx = "1.10.1"
 androidGradlePlugin = "9.3.1"
